@@ -1,0 +1,111 @@
+body {
+    min-height: 100vh;
+    background: #f0f4ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Nunito', sans-serif;
+    padding: 1rem;
+}
+ 
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 2.5rem 2rem 2rem;
+    width: min(440px, 100%);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+ 
+.card-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #1e1e2e;
+    margin-bottom: 4px;
+}
+ 
+.card-sub {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 1.5rem;
+}
+ 
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.5fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+ 
+.field label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #555;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+ 
+.field input {
+    width: 100%;
+    padding: 0.55rem 0.5rem;
+    font-size: 1.1rem;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    color: #1e1e2e;
+    background: #f7f8fc;
+    border: 2px solid #e4e7f0;
+    border-radius: 10px;
+    outline: none;
+    text-align: center;
+    transition: border-color 0.2s, background 0.2s;
+    -moz-appearance: textfield;
+}
+.field input::-webkit-inner-spin-button,
+.field input::-webkit-outer-spin-button { -webkit-appearance: none; }
+.field input:focus { border-color: #4f7ef8; background: #eef2ff; }
+.field input.error { border-color: #f05454; background: #fff5f5; }
+ 
+.err-msg {
+    font-size: 0.8rem;
+    color: #f05454;
+    min-height: 18px;
+    margin-bottom: 10px;
+    padding-left: 4px;
+}
+ 
+.btn {
+    width: 100%;
+    padding: 0.85rem;
+    background: #4f7ef8;
+    color: #fff;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    font-weight: 800;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    letter-spacing: 0.03em;
+    transition: background 0.2s, transform 0.1s;
+}
+.btn:hover { background: #3a6af5; }
+.btn:active { transform: scale(0.98); }
+ 
+.result {
+    margin-top: 1rem;
+    display: none;
+}
+.result.show { display: block; }
+ 
+.result-line {
+    text-align: center;
+    font-size: 1rem;
+    color: #555;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    line-height: 1.6;
+}
+.result-line b {
+    color: #4f7ef8;
+    font-weight: 800;
+}
